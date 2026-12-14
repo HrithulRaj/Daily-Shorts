@@ -1,0 +1,10 @@
+.work/
+output/*/video.mp4
+output/*/cover.png
+__pycache__/
+.avatar_preview.png
+.venv/
+secrets.local.json
+.studio.log
+.studio.lastauto
+teaser/.work/

@@ -1,0 +1,93 @@
+{
+  "topic": "Prompt trick: tell the AI to ask you questions before answering",
+  "title": "Ee oru line AI-ye 10x smart aakkum 🤯",
+  "scenes": [
+    {
+      "headline": "1 Prompt Trick",
+      "voice": "AI-ൽ നിന്ന് ഒരു average answer ആണോ കിട്ടുന്നത്? ഈ ഒരു prompt trick try ചെയ്ത് നോക്ക്.",
+      "caption": "AI-il ninnu oru average answer aano kittunnath? Ee oru prompt trick try cheythu nokk.",
+      "image_type": "illustration",
+      "image_query": "confused person laptop AI",
+      "image_prompt": "a confused young Indian man staring at a glowing AI chatbot answer on a laptop at night",
+      "mood": "tense",
+      "emoji": "🤔",
+      "highlight_word": "average"
+    },
+    {
+      "headline": "The Mistake",
+      "voice": "മിക്കവരും ഒരു വലിയ question type ചെയ്ത് നേരെ answer ചോദിക്കും.",
+      "caption": "Mikkavarum oru valiya question type cheythu nere answer chodikkum.",
+      "image_type": "illustration",
+      "image_query": "typing long question",
+      "image_prompt": "hands typing a very long question into a chat app on a laptop, neon purple light",
+      "mood": "serious",
+      "emoji": "❌",
+      "highlight_word": "answer"
+    },
+    {
+      "headline": "AI Just Guesses",
+      "voice": "പക്ഷേ AI-ക്ക് നിങ്ങളുടെ situation അറിയില്ല. അതുകൊണ്ട് അത് guess ചെയ്യും.",
+      "caption": "Pakshe AI-kku ningalude situation ariyilla. Athukond athu guess cheyyum.",
+      "image_type": "illustration",
+      "image_query": "robot guessing",
+      "image_prompt": "a cute robot scratching its head with question marks floating around it",
+      "mood": "thinking",
+      "emoji": "🎲",
+      "highlight_word": "guess"
+    },
+    {
+      "headline": "Add This Line",
+      "voice": "പകരം, prompt-ന്റെ അവസാനം ഇത് add ചെയ്യൂ: Answer ചെയ്യുന്നതിന് മുമ്പ് എന്നോട് മൂന്ന് questions ചോദിക്കൂ.",
+      "caption": "Pakaram, prompt-inte avasaanam ith add cheyyu: Answer cheyyunnathinu munp ennod moonnu questions chodikku.",
+      "image_type": "illustration",
+      "image_query": "prompt text chat",
+      "image_prompt": "a glowing chat message bubble with a magic sparkle, futuristic interface",
+      "mood": "confident",
+      "emoji": "✍️",
+      "highlight_word": "questions"
+    },
+    {
+      "headline": "It Asks First",
+      "voice": "അപ്പോൾ AI നിങ്ങളുടെ goal, budget, level ഒക്കെ ചോദിച്ച് മനസ്സിലാക്കും.",
+      "caption": "Appol AI ningalude goal, budget, level okke chodichu manassilaakkum.",
+      "image_type": "illustration",
+      "image_query": "AI asking questions",
+      "image_prompt": "a friendly AI robot holding a clipboard asking questions to a smiling student",
+      "mood": "happy",
+      "emoji": "💡",
+      "highlight_word": "goal,"
+    },
+    {
+      "headline": "Works Everywhere",
+      "voice": "Result? നിങ്ങൾക്ക് വേണ്ടി മാത്രം ഉണ്ടാക്കിയ ഒരു personal answer. ChatGPT, Claude, Gemini, എല്ലാത്തിലും ഇത് work ചെയ്യും.",
+      "caption": "Result? Ningalkku vendi maathram undaakkiya oru personal answer. ChatGPT, Claude, Gemini, ellaathilum ith work cheyyum.",
+      "image_type": "real",
+      "image_query": "ChatGPT logo",
+      "image_prompt": "the logos of popular AI chat assistants floating together in space",
+      "mood": "shocked",
+      "emoji": "🤯",
+      "highlight_word": "personal"
+    },
+    {
+      "headline": "Follow For More",
+      "voice": "ഇതുപോലെ daily AI tips-ന് follow ചെയ്യൂ. ഇന്ന് തന്നെ try ചെയ്ത് comment ചെയ്യൂ!",
+      "caption": "Ithupole daily AI tips-inu follow cheyyu. Innu thanne try cheythu comment cheyyu!",
+      "image_type": "illustration",
+      "image_query": "follow subscribe",
+      "image_prompt": "a big glowing follow button and notification bell, celebration confetti",
+      "mood": "happy",
+      "emoji": "🔔",
+      "highlight_word": "follow"
+    }
+  ],
+  "description": "AI-yil ninnu better answers kittan ee simple prompt trick use cheyyu. ChatGPT, Claude, Gemini ellaathilum work cheyyum! Daily AI tips-inu follow cheyyu 🔔",
+  "hashtags": [
+    "#shorts",
+    "#malayalam",
+    "#aitips",
+    "#chatgpt",
+    "#prompt",
+    "#techmalayalam",
+    "#manglish"
+  ]
+}

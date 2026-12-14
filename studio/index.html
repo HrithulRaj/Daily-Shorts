@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Cowboy Studio</title>
+<link rel="icon" href="/site/assets/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1026;--deep:#140b2e;--card:#161c3d;--line:#2a3160;--ink:#f3f3fb;--soft:#b9bbdb;--acc:#ffe14d;--pur:#7c5cff;--red:#ff3054;--ok:#39ff88}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif}
+a{color:var(--acc)}
+h1,h2{line-height:1.1;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(28px,4vw,40px)}h2{font-size:24px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--deep);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;margin-right:auto}
+.brand img{width:40px;height:40px}.brand b{color:var(--acc)}
+button,.btn{font:600 16px Poppins,sans-serif;border-radius:999px;border:0;cursor:pointer;min-height:44px;padding:10px 22px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--acc);color:#14112b}
+.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.red{background:var(--red);color:#fff}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+section{padding-block:28px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.big{font-size:19px;padding:16px 30px;width:100%}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.muted{color:var(--soft);font-size:15px}
+.status{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:10px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--soft);flex:none}
+.dot.run{background:var(--acc);animation:p 1s infinite}.dot.ok{background:var(--ok)}.dot.err{background:var(--red)}
+@keyframes p{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.dot.run{animation:none}}
+pre{background:#070a1c;border-radius:14px;padding:14px;height:230px;overflow:auto;font:13px/1.5 ui-monospace,Consolas,monospace;color:#cfd2f0;margin:0;white-space:pre-wrap}
+.warn{background:#3a1430;border:1px solid var(--red);border-radius:16px;padding:12px 16px;margin-top:14px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.vid video{width:100%;aspect-ratio:9/16;background:#000;display:block}
+.vid div{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vid h3{font-size:16px;margin:0;line-height:1.35}
+.vid button,.vid a{min-height:40px;padding:8px 14px;font-size:15px}
+.empty{color:var(--soft);padding:30px;text-align:center;border:2px dashed var(--line);border-radius:20px}
+.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+label{display:block;font-size:14px;color:var(--soft);margin:12px 0 6px}
+input{font:16px Poppins,sans-serif;color:var(--ink);background:#0e1430;border:2px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+.saved{color:var(--ok);font-size:13px;font-weight:600}
+.chk{display:flex;gap:10px;align-items:center;margin-top:14px;color:var(--ink)}
+.chk input{width:22px;height:22px;accent-color:var(--acc)}
+ol{padding-left:20px;margin:0}li{margin-bottom:6px}
+@media(max-width:760px){.top{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><img src="/site/assets/icon.png" alt="">AI <b>Cowboy</b> Studio</div>
+  <a class="btn alt" href="/site/" target="_blank">Open website</a>
+  <a class="btn red" id="ig" href="https://www.instagram.com/aicowboy.malayalam/" target="_blank">Instagram</a>
+</div></header>
+
+<main class="wrap">
+<section class="top">
+  <div class="panel">
+    <h1>Make today's Reel</h1>
+    <p class="muted">One click: idea, script, deep voice, pictures, editing, captions and sound. It takes about 2–4 minutes.</p>
+    <button class="big" id="go">Make a video now</button>
+    <div class="row">
+      <button class="alt" id="test">Quick test (no internet)</button>
+      <button class="alt" id="stop" hidden>Stop</button>
+    </div>
+    <p class="muted" id="sched" style="margin-top:14px"></p>
+    <p class="muted" id="queue"></p>
+    <div class="warn" id="warn" hidden></div>
+  </div>
+  <div class="panel">
+    <div class="status"><span class="dot" id="dot"></span><span id="stText">Ready</span></div>
+    <pre id="log">Press "Make a video now" to start. Progress shows here.</pre>
+  </div>
+</section>
+
+<section>
+  <h2>Your videos</h2>
+  <div class="grid" id="vids"></div>
+</section>
+
+<section class="set">
+  <div class="panel">
+    <h2>Free AI keys</h2>
+    <p class="muted">Needed for writing new scripts by itself. Add one of the two. Keys stay only on this computer (in <code>secrets.local.json</code>).</p>
+    <label for="GITHUB_TOKEN">GitHub token <span class="saved" data-k="GITHUB_TOKEN"></span></label>
+    <input id="GITHUB_TOKEN" type="password" placeholder="github_pat_..." autocomplete="off">
+    <label for="GEMINI_API_KEY">or Google Gemini key <span class="saved" data-k="GEMINI_API_KEY"></span></label>
+    <input id="GEMINI_API_KEY" type="password" placeholder="AIza..." autocomplete="off">
+    <details class="muted" style="margin-top:10px"><summary>How to get a free key</summary>
+      <ol style="margin-top:8px">
+        <li><b>Gemini (easiest):</b> open aistudio.google.com → <i>Get API key</i> → <i>Create API key</i> → copy it.</li>
+        <li><b>GitHub:</b> github.com → Settings → Developer settings → Fine-grained tokens → Generate → under Permissions give <i>Models: Read</i> → copy it.</li>
+      </ol>
+    </details>
+    <h2 style="margin-top:22px">Telegram (optional)</h2>
+    <p class="muted">Also send each new video to your phone.</p>
+    <label for="TELEGRAM_BOT_TOKEN">Bot token <span class="saved" data-k="TELEGRAM_BOT_TOKEN"></span></label>
+    <input id="TELEGRAM_BOT_TOKEN" type="password" autocomplete="off">
+    <label for="TELEGRAM_CHAT_ID">Chat ID <span class="saved" data-k="TELEGRAM_CHAT_ID"></span></label>
+    <input id="TELEGRAM_CHAT_ID" autocomplete="off">
+    <div class="row"><button id="saveKeys">Save keys</button><span class="saved" id="keysOk"></span></div>
+  </div>
+  <div class="panel">
+    <h2>Daily schedule</h2>
+    <p class="muted">While this Studio window is open, it makes one video a day automatically.</p>
+    <label class="chk"><input type="checkbox" id="auto">Make a video every day automatically</label>
+    <label for="time">Time (this computer's clock)</label>
+    <input id="time" type="time" value="06:00" style="max-width:180px">
+    <div class="row"><button id="saveSched">Save schedule</button><span class="saved" id="schedOk"></span></div>
+    <h2 style="margin-top:26px">How to post</h2>
+    <ol class="muted">
+      <li>Press <b>Download</b> on today's video (or send it to your phone with Telegram).</li>
+      <li>Press <b>Copy caption</b> and keep it ready.</li>
+      <li>On Instagram: <b>+ → Reel</b>, pick the video, paste the caption.</li>
+      <li>Advanced settings → turn on <b>AI label</b>.</li>
+      <li>Post between <b>7 and 9 PM</b> for the most views.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let st = null, shown = '', timer = null, schedLoaded = false;
+
+async function api(path, body) {
+  const r = await fetch(path, body === undefined ? {} : {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+  return r.json();
+}
+async function copy(text, btn) {
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+  const old = btn.textContent; btn.textContent = 'Copied!'; setTimeout(() => btn.textContent = old, 1500);
+}
+
+function draw(s) {
+  st = s;
+  const dot = $('dot');
+  dot.className = 'dot' + (s.running ? ' run' : s.exit === 0 ? ' ok' : s.exit ? ' err' : '');
+  $('stText').textContent = s.running ? (s.test ? 'Testing…' : 'Making your video…') : s.exit === 0 ? 'Done! Your video is below.' : s.exit ? 'Something went wrong (see the log)' : 'Ready';
+  $('go').disabled = $('test').disabled = s.running;
+  $('stop').hidden = !s.running;
+  if (s.log.length) {
+    const txt = s.log.join('\n');
+    if (txt !== $('log').textContent) { $('log').textContent = txt; $('log').scrollTop = 1e9; }
+  }
+  $('sched').textContent = s.auto ? `Automatic: every day at ${s.time} while this window is open.` : 'Automatic daily video is off.';
+  $('queue').textContent = s.queue ? `${s.queue} ready-made script(s) waiting. They are used first.` : '';
+  const hasAI = s.keys.GITHUB_TOKEN || s.keys.GEMINI_API_KEY;
+  $('warn').hidden = hasAI || s.queue > 0;
+  $('warn').innerHTML = 'No scripts left and no AI key saved. Add a free <b>Gemini key</b> below so new scripts can be written automatically.';
+  document.querySelectorAll('.saved[data-k]').forEach(el => el.textContent = s.keys[el.dataset.k] ? '✓ saved' : '');
+  if (!schedLoaded) { $('auto').checked = s.auto; $('time').value = s.time; schedLoaded = true; }
+
+  const key = s.videos.map(v => v.id).join();
+  if (key !== shown) {
+    shown = key;
+    $('vids').innerHTML = s.videos.length ? s.videos.map((v, i) => `
+      <div class="vid">
+        <video controls preload="metadata" src="${esc(v.video)}"${v.cover ? ` poster="${esc(v.cover)}"` : ''}></video>
+        <div><h3>${esc(v.title)}</h3><span class="muted">${esc(v.made)}</span>
+          <div class="row" style="margin-top:auto">
+            <button data-copy="${i}">Copy caption</button>
+            <a class="btn alt" href="${esc(v.video)}?download">Download</a>
+          </div></div></div>`).join('')
+      : '<div class="empty">No videos yet. Press <b>Make a video now</b>, or <b>Quick test</b> to check everything is installed.</div>';
+  }
+  clearTimeout(timer);
+  timer = setTimeout(refresh, s.running ? 1500 : 8000);
+}
+async function refresh() { try { draw(await api('/api/state')); } catch (e) { $('stText').textContent = 'Studio is not running. Start it again.'; $('dot').className = 'dot err'; timer = setTimeout(refresh, 5000); } }
+
+$('go').addEventListener('click', async () => { await api('/api/run', {test:false}); refresh(); });
+$('test').addEventListener('click', async () => { await api('/api/run', {test:true}); refresh(); });
+$('stop').addEventListener('click', async () => { await api('/api/stop', {}); refresh(); });
+$('vids').addEventListener('click', e => { const b = e.target.closest('[data-copy]'); if (b) copy(st.videos[+b.dataset.copy].post, b); });
+$('saveKeys').addEventListener('click', async () => {
+  const body = {};
+  ['GITHUB_TOKEN','GEMINI_API_KEY','TELEGRAM_BOT_TOKEN','TELEGRAM_CHAT_ID'].forEach(k => { body[k] = $(k).value; $(k).value = ''; });
+  await api('/api/keys', body); $('keysOk').textContent = 'Saved'; setTimeout(() => $('keysOk').textContent = '', 2000); refresh();
+});
+$('saveSched').addEventListener('click', async () => {
+  await api('/api/schedule', {auto: $('auto').checked, time: $('time').value || '06:00'});
+  $('schedOk').textContent = 'Saved'; setTimeout(() => $('schedOk').textContent = '', 2000); refresh();
+});
+refresh();
+}
+</script>
+</body>
+</html>

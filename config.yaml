@@ -1,0 +1,48 @@
+# ============================================================
+#  Daily Shorts – settings. Edit these, nothing else needed.
+# ============================================================
+
+channel:
+  name: "AI Cowboy Malayalam"      # shown at the top of every video
+  handle: "@aicowboy.malayalam"    # your Instagram handle
+  instagram: "https://www.instagram.com/aicowboy.malayalam/"
+
+content:
+  niche: "AI and tech tips"
+  audience: "Malayali students, job-seekers and small business owners who want to use AI tools in daily life"
+  language: "Manglish"             # Malayalam speech, Manglish (Roman) captions
+  target_seconds: 45               # length of each Short
+  use_trending: true               # read today's tech headlines for fresh ideas
+
+# Free AI that writes the script.
+#  - "github": GitHub Models, free and needs no key (works automatically in GitHub Actions)
+#  - "gemini": Google Gemini free tier, needs secret GEMINI_API_KEY
+writer:
+  provider: "github"
+  github_model: "openai/gpt-4.1"
+  gemini_model: "gemini-2.5-flash"
+
+voice:
+  # Free Microsoft Edge neural voices. Malayalam: ml-IN-MidhunNeural (male), ml-IN-SobhanaNeural (female)
+  name: "ml-IN-MidhunNeural"
+  rate: "+4%"                      # speaking speed
+  pitch: "-8Hz"                    # deeper voice made by the voice engine itself (clean). -12Hz = deeper
+
+avatar:
+  enabled: true                    # cartoon host who talks at the bottom of the video
+  voice_pitch: 1.0                 # extra depth effect: 0.94 = a bit deeper, 0.90 = very deep, 1.0 = off
+
+style:
+  # Colours (hex). Background gradient top -> bottom, plus accent and highlight.
+  bg_top: "#0B1026"
+  bg_bottom: "#1B0B3A"
+  accent: "#7C5CFF"
+  highlight: "#FFE14D"
+  sfx_volume: 1.0                  # sound effects (whoosh, pop, ding...): 0 = off
+  auto_music: true                 # free generated lo-fi beat when assets/music/ is empty
+  music_volume: 0.12               # background music volume (put free .mp3 files in assets/music/)
+
+studio:
+  # Used when you run the Studio on your own computer (python app.py)
+  auto_daily: true                 # make the day's video automatically while the Studio is open
+  daily_time: "06:00"              # your computer's local time

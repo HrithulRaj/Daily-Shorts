@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Cowboy Malayalam: Free AI help, Malayalathil</title>
+<meta name="description" content="Free AI help in Malayalam: a prompt maker, copy-ready prompts, free AI tools and a new tip every day from AI Cowboy.">
+<meta name="theme-color" content="#0b1026">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AI Cowboy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Cowboy Malayalam: Free AI help, Malayalathil">
+<meta property="og:description" content="Prompt maker, copy-ready prompts, free AI tools and daily AI tips in Malayalam.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/poppins-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Poppins;font-weight:500;font-style:normal;font-display:swap;src:url(assets/fonts/poppins-medium.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/poppins-semibold.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:800;font-style:normal;font-display:swap;src:url(assets/fonts/poppins-extrabold.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#0b1026;--deep:#140b2e;--card:#161c3d;--line:#2a3160;--ink:#f3f3fb;--soft:#b9bbdb;--acc:#ffe14d;--pur:#7c5cff;--red:#ff3054}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@supports (overflow-x:clip){body{overflow-x:clip}}
+a{color:var(--acc)}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800}
+h1{font-size:clamp(36px,6vw,58px)}
+h2{font-size:clamp(28px,4vw,42px)}
+h3{font-size:19px;font-weight:600;line-height:1.3}
+p{margin:0 0 1em}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px,env(safe-area-inset-right)) clamp(40px,6vw,80px) max(5vw,16px,env(safe-area-inset-left))}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);font-size:clamp(16px,2vw,19px);max-width:60ch}
+button,.btn{font:600 16px Poppins,system-ui,sans-serif;-webkit-appearance:none;appearance:none;touch-action:manipulation;border-radius:999px;border:0;cursor:pointer;min-height:44px;padding:10px 22px;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn{background:var(--acc);color:#14112b}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn.red{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+input,select,textarea{font:500 16px Poppins,system-ui,sans-serif;-webkit-appearance:none;appearance:none;color:var(--ink);background:#0e1430;border:2px solid var(--line);border-radius:14px;padding:11px 14px;width:100%}
+input:focus,textarea:focus{border-color:var(--pur);outline:none}
+input[type=search]::-webkit-search-decoration{-webkit-appearance:none}
+input[type=checkbox]{-webkit-appearance:checkbox;appearance:auto;padding:0}
+::placeholder{color:#7d81a8;opacity:1}
+label{font-size:14px;color:var(--soft);display:block;margin-bottom:6px}
+
+/* nav */
+nav{position:-webkit-sticky;position:sticky;top:0;z-index:5;background:rgba(11,16,38,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding-top:env(safe-area-inset-top);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px,env(safe-area-inset-right)) 10px max(5vw,16px,env(safe-area-inset-left));max-width:none}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:19px;flex:none}
+.brand img{width:40px;height:40px}
+.brand b{color:var(--acc)}
+.links{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;color:var(--soft);text-decoration:none;font-weight:500;padding:10px 12px;border-radius:999px;white-space:nowrap;font-size:15px}
+@media(hover:hover){.links a:hover{color:var(--ink);background:var(--card)}.btn:hover{filter:brightness(1.08)}.chip:hover{border-color:var(--pur)}}
+.links a.on{color:var(--ink);background:var(--card)}
+nav .btn{flex:none;padding:8px 18px;min-height:40px}
+@media(max-width:760px){html{scroll-padding-top:112px}nav .wrap{flex-wrap:wrap;gap:4px 12px;padding-bottom:6px}.links{order:3;flex:1 1 100%;margin:0 -8px}nav .btn{margin-left:auto;padding:6px 16px;min-height:36px;font-size:15px}}
+
+/* hero */
+.hero{background:var(--deep);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:end}
+.hero h1 b{color:var(--acc);font-weight:800}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 clamp(40px,6vw,80px)}
+.stage{position:relative;align-self:end}
+.stage .disc{position:absolute;inset:8% 6% 0;background:var(--pur);border-radius:50% 50% 0 0}
+.stage img{position:relative;width:100%;max-width:470px;height:auto;margin:0 auto}
+.bubble{position:absolute;top:2%;left:-4%;background:#fff;color:#14112b;border-radius:22px;padding:14px 18px;max-width:250px;font-weight:600;font-size:15px;line-height:1.35;box-shadow:0 10px 30px rgba(0,0,0,.35);z-index:2}
+.bubble small{display:block;color:var(--pur);font-weight:800;font-size:13px;margin-bottom:4px}
+.bubble::after{content:"";position:absolute;bottom:-14px;right:40px;border:16px solid transparent;border-top-color:#fff;border-bottom:0}
+.facts{display:flex;gap:28px;flex-wrap:wrap;color:var(--soft);font-size:15px;margin-top:-20px;padding-bottom:36px}
+.facts strong{display:block;color:var(--ink);font-size:26px;font-weight:800}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:380px;width:100%;margin:0 auto}.bubble{left:0}.facts{margin-top:0}}
+@media(max-width:600px){.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;font-size:13px;line-height:1.35}.facts strong{font-size:24px;margin-bottom:2px}}
+@media(max-width:380px){.bubble{max-width:200px;font-size:14px;padding:10px 14px}.hero .cta .btn{flex:1 1 100%;justify-content:center}}
+@media(min-width:761px) and (max-width:1024px){.hero .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.bubble{left:-10%;max-width:210px}}
+@media(max-height:500px) and (orientation:landscape){.stage{max-width:300px}}
+
+/* prompt maker */
+.maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,28px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{background:#0e1430;color:var(--soft);border:2px solid var(--line);font-weight:500;padding:8px 16px}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#14112b;font-weight:600}
+.field{margin-bottom:16px}
+.toggle{display:flex;align-items:center;gap:12px;margin:10px 0;cursor:pointer;color:var(--ink);font-size:15px}
+.toggle input{width:22px;height:22px;accent-color:var(--acc);flex:none}
+.out{white-space:pre-wrap;overflow-wrap:anywhere;background:#0e1430;border:2px dashed var(--pur);border-radius:18px;padding:18px;min-height:220px;font-size:15px;line-height:1.6}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.ok{color:var(--acc);font-weight:600;font-size:14px}
+.outlabel{font-size:14px;color:var(--soft);margin-bottom:6px}
+@media(max-width:860px){.maker{grid-template-columns:1fr}}
+
+/* library */
+.lib{background:var(--deep)}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0}
+.bar input{max-width:340px;flex:1 1 240px}
+.bar .chips{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column}
+.card .tag{font-size:13px;color:var(--pur);font-weight:600;filter:brightness(1.5)}
+.card p{color:var(--soft);font-size:15px;flex:1}
+.card pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 Poppins,sans-serif;background:#0e1430;border-radius:14px;padding:12px;margin:0 0 12px;color:var(--ink)}
+.card button{align-self:flex-start;padding:8px 18px;min-height:40px}
+.empty{color:var(--soft);padding:20px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* tools */
+.tools{display:grid;gap:12px;margin-top:8px}
+.tool{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 20px}
+.tool h3{margin:0}
+.tool span{color:var(--soft);font-size:15px}
+.tool em{font-style:normal;font-size:13px;color:#14112b;background:var(--acc);border-radius:999px;padding:2px 10px;margin-left:8px;white-space:nowrap;font-weight:600}
+.tool a{font-weight:600;white-space:nowrap}
+@media(max-width:700px){.tool{grid-template-columns:1fr;gap:4px}.tool a{padding:6px 0}}
+
+/* tips */
+.tips{display:grid;gap:14px;margin-top:20px}
+details{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 20px}
+summary{cursor:pointer;padding:14px 0;font-weight:600;font-size:18px;list-style:none;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+summary::-webkit-details-marker{display:none}
+summary time{color:var(--acc);font-size:14px;font-weight:600}
+details ol{margin:0 0 16px;padding-left:22px;color:var(--soft)}
+details li{margin-bottom:8px}
+details li b{color:var(--ink)}
+
+/* follow */
+.follow{background:var(--pur);text-align:center}
+.follow h2{color:#fff}
+.follow p{color:#ecebff;max-width:56ch;margin:0 auto 24px}
+.follow .row{justify-content:center}
+.follow .btn.alt{border-color:#fff;color:#fff}
+footer{padding:28px max(5vw,16px) calc(28px + env(safe-area-inset-bottom));color:var(--soft);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+footer p{margin:4px 0}
+</style>
+<link rel="stylesheet" href="assets/chat.css">
+<script>
+/* Optional real-AI mode: paste your Cloudflare Worker address here (see chatbot-worker/README.md). Empty = built-in brain only. */
+window.AICB_CHAT_API = "";
+</script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="40" height="40">AI <b>Cowboy</b></a>
+  <div class="links">
+    <a href="#maker">Prompt maker</a><a href="#prompts">Prompts</a><a href="#tools">Free tools</a><a href="#tips">Daily tips</a>
+  </div>
+  <a class="btn red" id="navFollow" href="https://www.instagram.com/aicowboy.malayalam/" target="_blank" rel="noopener">Follow</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Free AI help, <b>Malayalathil</b></h1>
+    <p class="lead">AI Cowboy brings you one simple AI tip every day. On this site, make a perfect prompt in 10 seconds, copy tested prompts for study, jobs and business, and find AI tools you can use for free.</p>
+    <div class="cta">
+      <a class="btn" href="#maker">Make a prompt</a>
+      <a class="btn alt" href="#tools">See free AI tools</a>
+      <a class="btn alt" href="#chat">💬 Ask AI Cowboy</a>
+    </div>
+    <div class="facts">
+      <div><strong id="nTips">1</strong>daily tips so far</div>
+      <div><strong id="nPrompts">12</strong>copy-ready prompts</div>
+      <div><strong id="nTools">12</strong>free AI tools</div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="bubble"><small>Today's tip</small><span id="todayTip">Ee oru line AI-ye 10x smart aakkum</span></div>
+    <div class="disc"></div>
+    <picture><source srcset="assets/cowboy.webp" type="image/webp"><img src="assets/cowboy.png" width="900" height="972" fetchpriority="high" alt="AI Cowboy, a smiling cartoon cowboy with a wide hat and stubble"></picture>
+  </div>
+</div></header>
+
+<section class="band" id="maker"><div class="wrap">
+  <h2>Prompt maker</h2>
+  <p class="lead">Pick what you need, fill two boxes, copy the prompt and paste it into ChatGPT, Gemini or Claude.</p>
+  <div class="maker">
+    <div class="panel">
+      <div class="chips" id="tasks" role="group" aria-label="What do you need?"></div>
+      <div class="field"><label for="f1" id="l1"></label><input id="f1" autocomplete="off" enterkeyhint="next"></div>
+      <div class="field"><label for="f2" id="l2"></label><input id="f2" autocomplete="off" enterkeyhint="done"></div>
+      <label class="toggle"><input type="checkbox" id="ask" checked>Ask me questions first (better answers)</label>
+      <label class="toggle"><input type="checkbox" id="mal">Reply in simple Malayalam</label>
+    </div>
+    <div class="panel">
+      <div class="outlabel" id="outLabel">Your prompt</div>
+      <div class="out" id="out" aria-live="polite" aria-labelledby="outLabel"></div>
+      <div class="row">
+        <button type="button" class="btn" id="copyOut">Copy prompt</button>
+        <span class="ok" id="copied" hidden>Copied!</span>
+      </div>
+      <div class="row" style="font-size:15px">Open:
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>·<a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>·<a href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band lib" id="prompts"><div class="wrap">
+  <h2>Prompt library</h2>
+  <p class="lead">Tested prompts. Replace the ____ parts with your own details.</p>
+  <div class="bar">
+    <input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search prompts, e.g. resume" aria-label="Search prompts">
+    <div class="chips" id="cats"></div>
+  </div>
+  <div class="grid" id="lib"></div>
+</div></section>
+
+<section class="band" id="tools"><div class="wrap">
+  <h2>Free AI tools</h2>
+  <p class="lead">Tools with a free plan, sorted by what you want to do. Free limits change often, so check each site.</p>
+  <div class="chips" id="tcats"></div>
+  <div class="tools" id="toolList"></div>
+</div></section>
+
+<section class="band lib" id="tips"><div class="wrap">
+  <h2>Daily tips</h2>
+  <p class="lead">Every tip from the videos, written out step by step. New tips are added here automatically each day.</p>
+  <div class="tips" id="tipList"></div>
+</div></section>
+
+<section class="band follow"><div class="wrap">
+  <h2>One AI tip a day, in 1 minute</h2>
+  <p>Follow AI Cowboy for daily tips in Manglish. New Reel every day on Instagram.</p>
+  <div class="row">
+    <a class="btn" id="igLink" href="https://www.instagram.com/aicowboy.malayalam/" target="_blank" rel="noopener">Follow @aicowboy.malayalam on Instagram</a>
+  </div>
+</div></section>
+
+<footer>
+  <noscript><p>Please turn on JavaScript to use the prompt maker, prompt library and tools list.</p></noscript>
+  <p>AI Cowboy Malayalam · AI tips for Malayali students, job seekers and small businesses.</p>
+  <p>The videos use an AI voice and AI-made pictures. Always check important answers from AI tools yourself.</p>
+</footer>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+
+async function copyText(text, flag) {
+  let ok = false;
+  if (navigator.clipboard && window.isSecureContext) {
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
+  }
+  if (!ok) {   // older phones and plain http: hidden textarea copy (works on iPhone too)
+    const t = document.createElement('textarea');
+    t.value = text; t.readOnly = true; t.setAttribute('aria-hidden', 'true');
+    t.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(t);
+    t.focus(); t.select(); t.setSelectionRange(0, text.length);
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    t.remove();
+  }
+  if (!ok) { window.prompt('Copy this text:', text); return; }
+  if (flag) { flag.hidden = false; setTimeout(() => flag.hidden = true, 1600); }
+}
+
+/* ---------- prompt maker ---------- */
+const TASKS = [
+  {id:'resume', name:'Resume', a:['Job you want','e.g. Data entry operator'], b:['Your experience','e.g. 1 year, MS Excel, fresher'],
+   make:(a,b)=>`You are an expert career coach. Write a strong one-page resume summary and 6 bullet points for someone applying as a ${a}. My background: ${b}. Use action verbs, add numbers where possible, and keep it ATS-friendly.`},
+  {id:'interview', name:'Interview practice', a:['Job role','e.g. Bank clerk'], b:['Company or level','e.g. fresher, private bank'],
+   make:(a,b)=>`Act as an interviewer for a ${a} position (${b}). Ask me one interview question at a time and wait for my answer. After each answer, give honest feedback and a better sample answer. Start with an easy question.`},
+  {id:'study', name:'Study help', a:['Topic','e.g. Photosynthesis'], b:['Class or level','e.g. Class 10, Kerala syllabus'],
+   make:(a,b)=>`Explain ${a} for a ${b} student like a friendly teacher. Use simple words, one real-life example from Kerala, a short summary at the end, and 3 quick quiz questions to check my understanding.`},
+  {id:'business', name:'Business post', a:['Your business','e.g. Home bakery in Thrissur'], b:['What to promote','e.g. Christmas plum cake offer'],
+   make:(a,b)=>`I run a ${a}. Write 3 short Instagram/WhatsApp posts to promote: ${b}. Make them friendly and local, mix English with a little Manglish, add a clear call to action and 5 relevant hashtags.`},
+  {id:'email', name:'Email / letter', a:['Who is it to','e.g. My manager'], b:['What is it for','e.g. 2 days leave for a wedding'],
+   make:(a,b)=>`Write a polite, professional email to ${a} about: ${b}. Keep it short and clear, with a subject line, and give one more formal and one more friendly version.`},
+  {id:'explain', name:'Explain anything', a:['What to explain','e.g. How UPI works'], b:['Explain it for','e.g. my parents'],
+   make:(a,b)=>`Explain ${a} in a very simple way for ${b}. Use a familiar everyday comparison, short steps, and point out any safety tips they should know.`},
+];
+let task = TASKS[0];
+const memo = {};
+function drawTasks() {
+  $('tasks').innerHTML = TASKS.map(t => `<button type="button" class="chip" data-id="${t.id}" aria-pressed="${t===task}">${esc(t.name)}</button>`).join('');
+}
+function setTask(t) {
+  memo[task.id] = [$('f1').value, $('f2').value];
+  task = t; drawTasks();
+  $('l1').textContent = t.a[0]; $('f1').placeholder = t.a[1];
+  $('l2').textContent = t.b[0]; $('f2').placeholder = t.b[1];
+  [$('f1').value, $('f2').value] = memo[t.id] || ['', ''];
+  build();
+}
+function build() {
+  const a = $('f1').value.trim() || task.a[1].replace('e.g. ', '');
+  const b = $('f2').value.trim() || task.b[1].replace('e.g. ', '');
+  let p = task.make(a, b);
+  if ($('mal').checked) p += ' Reply in simple Malayalam (you can keep technical words in English).';
+  if ($('ask').checked) p += '\n\nBefore you answer, ask me 3 questions so you understand my situation better.';
+  $('out').textContent = p;
+}
+$('tasks').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) setTask(TASKS.find(t => t.id === b.dataset.id)); });
+['f1','f2','ask','mal'].forEach(id => $(id).addEventListener('input', build));
+$('copyOut').addEventListener('click', () => copyText($('out').textContent, $('copied')));
+
+/* ---------- prompt library ---------- */
+const LIB = [
+  {c:'Study', t:'Explain like a friend', d:'Understand any hard lesson fast.', p:'Explain ____ to me like a friendly teacher. Use simple words and one real-life Kerala example, then give me 3 quick quiz questions to check I understood.'},
+  {c:'Study', t:'Exam study plan', d:'A day-by-day plan before exams.', p:'I have an exam on ____ in ____ days. I can study ____ hours a day. Make a day-by-day study plan with short revision sessions and one practice test at the end.'},
+  {c:'Study', t:'Notes from any text', d:'Turn a long chapter into revision notes.', p:'Turn the text below into short revision notes: key points, important terms with meanings, and 5 likely exam questions.\n\n____ (paste text)'},
+  {c:'Jobs', t:'Fix my resume points', d:'Make your experience sound strong.', p:'Rewrite these resume points for a ____ job so they show results with numbers and strong action verbs. Keep each under 20 words:\n\n____ (paste points)'},
+  {c:'Jobs', t:'Mock interview', d:'Practise before the real interview.', p:'Act as an interviewer for a ____ role. Ask me one question at a time, wait for my answer, then give feedback and a better sample answer.'},
+  {c:'Jobs', t:'Cover letter', d:'A short, personal cover letter.', p:'Write a short cover letter for the ____ job at ____. My strengths: ____. Keep it under 200 words, confident but not boastful.'},
+  {c:'Business', t:'Instagram captions', d:'Posts for your small business.', p:'Write 5 Instagram captions for my ____ business in Kerala. Mix English and a little Manglish, add a call to action and 5 local hashtags.'},
+  {c:'Business', t:'WhatsApp offer message', d:'Broadcast message that sells.', p:'Write a short WhatsApp broadcast message for my ____ offer. Friendly, under 60 words, with a clear "reply to order" line.'},
+  {c:'Business', t:'Reply to a complaint', d:'Calm, polite customer replies.', p:'A customer wrote this complaint: ____ (paste). Write a polite, calm reply that apologises, explains how we will fix it and keeps them as a customer.'},
+  {c:'Daily life', t:'Is this a scam?', d:'Check suspicious messages and calls.', p:'I received this message: ____ (paste). Is it likely a scam? List the warning signs and tell me what I should do to stay safe.'},
+  {c:'Daily life', t:'Translate and simplify', d:'Understand English documents.', p:'Translate this into simple Malayalam and explain any difficult words in brackets:\n\n____ (paste text)'},
+  {c:'Daily life', t:'Budget meal plan', d:'A week of healthy Kerala meals.', p:'Plan 7 days of healthy Kerala-style meals for a family of ____ on a budget of about ₹____ a week, with a shopping list.'},
+];
+const CATS = ['All', ...new Set(LIB.map(x => x.c))];
+let cat = 'All';
+function drawLib() {
+  const q = $('q').value.trim().toLowerCase();
+  const list = LIB.filter(x => (cat === 'All' || x.c === cat) && (!q || (x.t + x.d + x.p).toLowerCase().includes(q)));
+  $('cats').innerHTML = CATS.map(c => `<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join('');
+  $('lib').innerHTML = list.length ? list.map(x => `<div class="card"><span class="tag">${esc(x.c)}</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><pre>${esc(x.p)}</pre><button type="button" class="btn" data-i="${LIB.indexOf(x)}">Copy</button></div>`).join('')
+    : '<p class="empty">No prompts match. Try another word, like "exam" or "offer".</p>';
+}
+$('q').addEventListener('input', drawLib);
+$('cats').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { cat = b.dataset.c; drawLib(); } });
+$('lib').addEventListener('click', e => {
+  const b = e.target.closest('button[data-i]'); if (!b) return;
+  copyText(LIB[+b.dataset.i].p); b.textContent = 'Copied!'; setTimeout(() => b.textContent = 'Copy', 1500);
+});
+
+/* ---------- free tools ---------- */
+const TOOLS = [
+  {c:'Chat', n:'ChatGPT', u:'https://chatgpt.com/', d:'Ask anything, write, plan and brainstorm.', f:'Free plan'},
+  {c:'Chat', n:'Google Gemini', u:'https://gemini.google.com/', d:'AI chat that works well with Google apps.', f:'Free plan'},
+  {c:'Chat', n:'Claude', u:'https://claude.ai/', d:'Great for long documents and careful writing.', f:'Free plan'},
+  {c:'Chat', n:'Microsoft Copilot', u:'https://copilot.microsoft.com/', d:'Chat plus quick image creation.', f:'Free'},
+  {c:'Study', n:'Perplexity', u:'https://www.perplexity.ai/', d:'Search answers with links to sources.', f:'Free plan'},
+  {c:'Study', n:'NotebookLM', u:'https://notebooklm.google.com/', d:'Upload notes or PDFs and ask questions about them.', f:'Free'},
+  {c:'Study', n:'Gamma', u:'https://gamma.app/', d:'Make presentation slides from a short text.', f:'Free credits'},
+  {c:'Language', n:'Google Translate', u:'https://translate.google.com/', d:'Malayalam and English, including camera translation.', f:'Free'},
+  {c:'Language', n:'Google Lens', u:'https://lens.google/', d:'Point your camera to search or translate text.', f:'Free'},
+  {c:'Design', n:'Canva', u:'https://www.canva.com/', d:'Posters, posts and AI design tools.', f:'Free plan'},
+  {c:'Design', n:'remove.bg', u:'https://www.remove.bg/', d:'Remove a photo background in seconds.', f:'Free preview size'},
+  {c:'Video', n:'CapCut', u:'https://www.capcut.com/', d:'Edit Reels with auto captions and effects.', f:'Free plan'},
+];
+const TC = ['All', ...new Set(TOOLS.map(x => x.c))];
+let tc = 'All';
+function drawTools() {
+  $('tcats').innerHTML = TC.map(c => `<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===tc}">${esc(c)}</button>`).join('');
+  $('toolList').innerHTML = TOOLS.filter(x => tc === 'All' || x.c === tc).map(x =>
+    `<div class="tool"><h3>${esc(x.n)}<em>${esc(x.f)}</em></h3><span>${esc(x.d)}</span><a href="${esc(x.u)}" target="_blank" rel="noopener">Open site<span class="sr"> ${esc(x.n)}</span></a></div>`).join('');
+}
+$('tcats').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { tc = b.dataset.c; drawTools(); } });
+
+/* ---------- daily tips (docs/tips.json, updated by the daily run) ---------- */
+const FALLBACK = [{date:'2026-12-14', title:'Ee oru line AI-ye 10x smart aakkum', steps:[
+  {h:'1 Prompt Trick', text:'AI-il ninnu oru average answer aano kittunnath? Ee oru prompt trick try cheythu nokk.'},
+  {h:'Add This Line', text:'Prompt-inte avasaanam ith add cheyyu: Answer cheyyunnathinu munp ennod moonnu questions chodikku.'},
+  {h:'Works Everywhere', text:'ChatGPT, Claude, Gemini, ellaathilum ith work cheyyum.'}]}];
+const fmt = d => { const [y,m,dd] = String(d).split('-').map(Number); return new Date(y, m - 1, dd).toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'}); };
+const clean = s => String(s).replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, '').trim();
+let TIPS = [];
+function drawTips(tips) {
+  TIPS = tips;
+  $('nTips').textContent = tips.length;
+  if (tips[0]) $('todayTip').textContent = clean(tips[0].title);
+  $('tipList').innerHTML = tips.map((t, i) => `<details${i === 0 ? ' open' : ''}><summary><time>${esc(fmt(t.date))}</time>${esc(clean(t.title))}</summary>
+    <ol>${(t.steps || []).map(s => `<li><b>${esc(s.h)}:</b> ${esc(s.text)}</li>`).join('')}</ol></details>`).join('');
+}
+fetch('tips.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : Promise.reject()).then(t => drawTips(Array.isArray(t) && t.length ? t : FALLBACK)).catch(() => drawTips(FALLBACK));
+
+$('nPrompts').textContent = LIB.length;
+$('nTools').textContent = TOOLS.length;
+drawTasks(); setTask(TASKS[0]); drawLib(); drawTools();
+
+/* shared with the chat assistant (assets/chat.js) */
+const goTo = id => document.getElementById(id).scrollIntoView({behavior: 'smooth', block: 'start'});
+window.AICB = {
+  TASKS, LIB, TOOLS, tips: () => TIPS, copy: copyText, goTo,
+  instagram: $('igLink').href,
+  openTask(id, a, b) {
+    setTask(TASKS.find(t => t.id === id) || TASKS[0]);
+    $('f1').value = a || ''; $('f2').value = b || ''; build(); goTo('maker');
+  },
+  searchLib(q, c) { $('q').value = q || ''; cat = CATS.includes(c) ? c : 'All'; drawLib(); goTo('prompts'); },
+  showTools(c) { tc = TC.includes(c) ? c : 'All'; drawTools(); goTo('tools'); },
+};
+
+/* highlight the menu item of the section on screen */
+if ('IntersectionObserver' in window) {
+  const links = [...document.querySelectorAll('.links a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(a => {
+      const on = a.getAttribute('href') === '#' + e.target.id;
+      a.classList.toggle('on', on);
+      if (on && a.scrollIntoView && window.innerWidth <= 760) a.parentNode.scrollTo({left: a.offsetLeft - 16, behavior: 'smooth'});
+    });
+  }), {rootMargin: '-45% 0px -50% 0px'});
+  links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) io.observe(s); });
+}
+}
+</script>
+<script src="assets/chat.js" defer></script>
+</body>
+</html>
